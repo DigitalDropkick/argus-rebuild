@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Argus Security
+Exec=bash -c "sleep 5 && gnome-terminal --title='Argus 👁️' -- openclaw tui"
+X-GNOME-Autostart-enabled=true

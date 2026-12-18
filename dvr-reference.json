@@ -1,0 +1,501 @@
+{
+  "cameras": [
+    {
+      "id": 4,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 1280,
+      "height": 720,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 5,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 640,
+      "height": 360,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 6,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 1280,
+      "height": 720,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 7,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 1280,
+      "height": 720,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 11,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 640,
+      "height": 360,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": true
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 6,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 12,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 1280,
+      "height": 720,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": true
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 6,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 13,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 640,
+      "height": 360,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": true
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 6,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 14,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 640,
+      "height": 360,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": true
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 6,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 15,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 640,
+      "height": 360,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": true
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 6,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 16,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 640,
+      "height": 360,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": true
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 6,
+        "processinterval": 200,
+        "enabled": true
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 17,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 320,
+      "height": 240,
+      "settings": {
+        "active": false,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": false
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 18,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 320,
+      "height": 240,
+      "settings": {
+        "active": true,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": false
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 19,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 320,
+      "height": 240,
+      "settings": {
+        "active": false,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": false
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    },
+    {
+      "id": 20,
+      "flipx": false,
+      "flipy": false,
+      "rotate90": false,
+      "width": 320,
+      "height": 240,
+      "settings": {
+        "active": false,
+        "maxframerate": 10,
+        "maxframeraterecord": 10
+      },
+      "alerts": {
+        "minimuminterval": 60,
+        "active": false
+      },
+      "detector": {
+        "motiontimeout": 3,
+        "maxsensitivity": 100.0,
+        "minsensitivity": 20.0,
+        "recordondetect": false,
+        "recordonalert": false,
+        "recordmode": 0,
+        "processinterval": 200,
+        "enabled": false
+      },
+      "recorder": {
+        "minrecordtime": 15,
+        "maxrecordtime": 900,
+        "timelapseenabled": false,
+        "quality": 5,
+        "buffer": 0,
+        "resize": 0
+      }
+    }
+  ],
+  "sequence": {
+    "enabled": true,
+    "warn_min_prob": 0.2,
+    "review_min_prob": 0.0,
+    "daily_limit": 300,
+    "quiet_summary": false
+  }
+}

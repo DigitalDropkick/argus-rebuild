@@ -1,0 +1,16 @@
+[Unit]
+Description=Argus Network Heal — fast internet failover daemon
+After=network-online.target NetworkManager.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bmesecurity
+ExecStart=/home/bmesecurity/.openclaw/workspace/scripts/net_heal.sh
+Restart=always
+RestartSec=5
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=multi-user.target

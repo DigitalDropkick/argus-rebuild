@@ -1,0 +1,14 @@
+* * * * * /home/bmesecurity/.openclaw/workspace/scripts/hc_health.sh
+* * * * * XDG_RUNTIME_DIR=/run/user/$(id -u bmesecurity) systemctl --user is-active openclaw-gateway > /dev/null 2>&1 || (XDG_RUNTIME_DIR=/run/user/$(id -u bmesecurity) systemctl --user restart openclaw-gateway && curl -s -X POST "https://api.telegram.org/botREBUILD_TELEGRAM_3_END/sendMessage" -d "chat_id=REBUILD_DM_CHAT_2_END" -d "text=⚠️ Argus self-healed\%0AOpenClaw gateway was down — auto-restarted at $(date +\%H:\%M:\%S)\%0AMonitor for repeated restarts." --max-time 10 > /dev/null 2>&1) >> /tmp/openclaw_restart.log 2>&1
+* * * * * /home/bmesecurity/.openclaw/workspace/scripts/network_watch.sh
+0 */6 * * * /home/bmesecurity/.openclaw/workspace/scripts/track_data.sh
+*/20 * * * * /home/bmesecurity/.openclaw/workspace/scripts/temp_watch.sh
+0 7 * * * /home/bmesecurity/.openclaw/workspace/scripts/agentdvr_watchdog.sh
+*/5 * * * * /usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/ensure_recording.py --no-verify >>/tmp/ensure_recording.log 2>&1
+15 3 * * * /home/bmesecurity/.openclaw/workspace/scripts/retain_footage.sh >> /home/bmesecurity/.openclaw/workspace/logs/retention_cron.log 2>&1
+15 */3 * * * DISPLAY=:0 XAUTHORITY=/home/bmesecurity/.Xauthority /home/bmesecurity/.openclaw/workspace/scripts/browser_stale_watch.sh --notify >> /home/bmesecurity/.openclaw/workspace/logs/browser_stale_watch.log 2>&1
+*/2 * * * * /usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/dup_recording_watch.py >> /home/bmesecurity/.openclaw/workspace/logs/dup_recording_watch.cron.log 2>&1
+* * * * * /usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/log_archiver.py >> /home/bmesecurity/.openclaw/workspace/logs/log_archiver.cron.log 2>&1
+10 19 * * * /usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/night_selfcheck.py --dest dm >> /home/bmesecurity/.openclaw/workspace/logs/night_selfcheck.log 2>&1
+* * * * * /home/bmesecurity/.openclaw/workspace/scripts/link_quality_watch.sh >/dev/null 2>&1
+* * * * * /usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/alert_spool.py --drain >> /home/bmesecurity/.openclaw/workspace/logs/alert_spool.log 2>&1

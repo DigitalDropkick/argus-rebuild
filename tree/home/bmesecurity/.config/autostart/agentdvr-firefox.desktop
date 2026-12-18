@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Agent DVR - Chromium
+Comment=Open Agent DVR in Chromium fullscreen on login
+Exec=bash -c 'sleep 12 && chromium --ozone-platform=wayland --no-sandbox --password-store=basic --start-fullscreen http://localhost:8090'
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "defaults": {
+      "bootstrapMaxChars": 60000,
+      "bootstrapTotalMaxChars": 120000,
+      "model": {
+        "primary": "anthropic/claude-sonnet-5-5"
+      },
+      "heartbeat": {
+        "every": "6h"
+      }
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback"
+  },
+  "channels": {
+    "telegram": {
+      "dmPolicy": "allowlist",
+      "groupPolicy": "allowlist"
+    }
+  }
+}

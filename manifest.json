@@ -1,0 +1,270 @@
+{
+  "etc/systemd/system/AgentDVR.service": {
+    "executable": false,
+    "sha256": "f85e0c4aa62caaf7749dfd7046a739456af40256d34d7eb191d131be243c3598"
+  },
+  "etc/systemd/system/AgentDVR.service.d/preload-drm.conf": {
+    "executable": false,
+    "sha256": "f46039be32d6fda6275252a2a6e8167cfe462e14e273176f9ddc8be1ebcdb69b"
+  },
+  "etc/systemd/system/bmess-alert-listener.service": {
+    "executable": false,
+    "sha256": "951b518ba0e4077fc5007721a0820170f8271c16be1f2056de09b34d6a253946"
+  },
+  "etc/systemd/system/bmess-boot-notify.service": {
+    "executable": false,
+    "sha256": "8ffc05ece3a34bb467a6a59646fcc7ffe6fc748b710361aa46028943ed1889d2"
+  },
+  "etc/systemd/system/bmess-camera-watchdog.service": {
+    "executable": false,
+    "sha256": "27a9e2a807ab3b12a418477c74cb474606b1c0e6c675b09c845b9deb39de246f"
+  },
+  "etc/systemd/system/bmess-keepalive.service": {
+    "executable": false,
+    "sha256": "33a843a90132124ad9ea43a29dce645d520b231e6812fc6a2970c176b11dd2b1"
+  },
+  "etc/systemd/system/bmess-location-reminder.service": {
+    "executable": false,
+    "sha256": "5abf152a9e3761274a6c80934cf1e8222edafa6a288f0c8c97700eb9d3ce18e7"
+  },
+  "etc/systemd/system/bmess-net-heal.service": {
+    "executable": false,
+    "sha256": "d850624b58445daa74098acb7653f9007d24eca8ed2c8ff185792ed70fd677ff"
+  },
+  "etc/systemd/system/bmess-tamper-alert.service": {
+    "executable": false,
+    "sha256": "20bfdf3a6863c3d34d93ee684d5b3cfb75bcba2f5c3b718800af9efdcfb763a0"
+  },
+  "etc/systemd/system/cam-proxy.service": {
+    "executable": false,
+    "sha256": "166dc766d61800db9a5e91cda9de36247ceb8318fab66475e999e4b954a193d9"
+  },
+  "home/bmesecurity/.config/autostart/agentdvr-firefox.desktop": {
+    "executable": false,
+    "sha256": "688a06795dd737ef5fc63e1f92db29dfbe6f9530391da2d033285d4bf34d2bc3"
+  },
+  "home/bmesecurity/.config/autostart/argus-tui.desktop": {
+    "executable": false,
+    "sha256": "4fc7a400666b99c66ce6cca57aa3f92e2784190dbe60d922ecc6cc8752b40b85"
+  },
+  "home/bmesecurity/.config/systemd/user/openclaw-gateway.service": {
+    "executable": false,
+    "sha256": "5a764229325450d4d3a6d163064aacf7dd8e6f364baee2b7a27db3e74991299b"
+  },
+  "home/bmesecurity/.config/systemd/user/openclaw-gateway.service.d/override.conf": {
+    "executable": false,
+    "sha256": "7821930b8c8eac87b7e31148a5bda5773b26b5d7d308e0471a9e354ea6c36c46"
+  },
+  "home/bmesecurity/.openclaw/workspace/cam-proxy.py": {
+    "executable": false,
+    "sha256": "e067d8a2d4b8e11621669eb7d34f5d8918ccd98d43b4a20815cd5e01748f991c"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/after_hours_start.sh": {
+    "executable": true,
+    "sha256": "f058f7be60054623cd807c8ccd3005c2f66447eab1d6b38882330e64954d688c"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/after_hours_stop.sh": {
+    "executable": true,
+    "sha256": "62dcd0e891dfab1508c21993256ef71af4538d209506ed5df5a7ff241756ae3c"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/agentdvr_watchdog.sh": {
+    "executable": true,
+    "sha256": "ea817911518b4ed719483c0b256d27d684a46e1373a3f8af5ac56eabc40a6e62"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py": {
+    "executable": false,
+    "sha256": "f0486637a80b6d4572bf4b3541fea4bebb3bf140c89ac3e3e5bdc94c866ee691"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/alert_spool.py": {
+    "executable": false,
+    "sha256": "53fbd6329a25dff1aea8f01847ea9a43919bd3e9b4ba3c5d090258d8a72b7138"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/boot_notify.sh": {
+    "executable": true,
+    "sha256": "1476ca0ad9adee06f9e1af7a861b26c4726158fb8653027b6ec917971afa9bcd"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/browser_stale_watch.sh": {
+    "executable": true,
+    "sha256": "57c9b87d772da66e585be6700ff4110a8fa1ba5b297666f2fe2fd441510e0356"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/camera_watchdog.py": {
+    "executable": false,
+    "sha256": "886708d540ee7729fe513ff52a5da4a5d4b3f263ef835a8e4256afe4a7616095"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/check_camera_block.sh": {
+    "executable": true,
+    "sha256": "21747b165dd49c9301d5f267cdddc35386c3394c872e674e11ae75f6733bed4b"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/detect_mode.sh": {
+    "executable": true,
+    "sha256": "ae16c6113313a866520b7ffd5ba1649ca1bd44e7c428b9c3a0f74ba891b37146"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/disk_check.sh": {
+    "executable": true,
+    "sha256": "2ac4719ae61ba9962af5ece2253abb4815f429c8c4110885742bad5c08dcce2b"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/dup_recording_watch.py": {
+    "executable": true,
+    "sha256": "fea9d99f223e4eec3ca9d78016cbea574ac1a826e981075d2535875ca397c45b"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/ensure_recording.py": {
+    "executable": true,
+    "sha256": "4e4d82b6006f900eee33438b96d8e39b1fdf248bca332538414510577d58135f"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/flag_clip.sh": {
+    "executable": true,
+    "sha256": "e244859ad7e5ca1243efc52e0c13b0b74659ea408360c685614dde94b8f23379"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/hc_health.sh": {
+    "executable": true,
+    "sha256": "877dbaa5988cba909c539efd639bfa98ca35dd30da947ed2cb2ef0cb2216e115"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/hourly_cam_watch.py": {
+    "executable": true,
+    "sha256": "8eb70876d468fff10c7c33718f04654d0425147aa4601bdefb054f4b759e5665"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/keepalive.sh": {
+    "executable": true,
+    "sha256": "bec86610be67473bac73a14b212b97d6b2f96f20cd020e325a46c67094d10345"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/launch_agentdvr_ff.sh": {
+    "executable": true,
+    "sha256": "d348bba877e2ffbbdb44ef576f36500caea3983e9b6815d2a846ad485958fbe6"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/link_quality_watch.sh": {
+    "executable": true,
+    "sha256": "73b135c156e8a8cef1d566dbd7cea911cd900ca01f377c9b418d4885dc51f088"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/location_reminder.sh": {
+    "executable": true,
+    "sha256": "419c950abbcdc830fdf3c9b2f0bd08353561eee98ffc41c4bf3668fa7b29be83"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/log_archiver.py": {
+    "executable": true,
+    "sha256": "ec08f62dbb77908ea7891a92de1c6eafbab2cf968afa88ad1c2e635851b89b1e"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh": {
+    "executable": true,
+    "sha256": "019e3579df36865b8dd7982561cc6c21191dbb69a80a616c8e5f808aadf5e45d"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/motion_filter.py": {
+    "executable": false,
+    "sha256": "1b059a0f920e4b29328f514ce6920e6022914aa6df4e52fd61c566355a15e833"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/motion_sequence.py": {
+    "executable": false,
+    "sha256": "e3a662f994e2949554bc6b82a783117118879c29afe17a392beec8f61701ebb6"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/motion_sheets.py": {
+    "executable": false,
+    "sha256": "02213c971e537940320723f59c47251a420efe7903447d68fdb538216d17ac3a"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/net_heal.sh": {
+    "executable": true,
+    "sha256": "321b74cc9248c1a4260f22e2a9d0e3df4912a824fcbd3455a0a582248b132e25"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/network_watch.sh": {
+    "executable": true,
+    "sha256": "772e151e5e2fbe4a54a044515b64f1980606f76bc11eb3970f89477380614a7c"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/night_selfcheck.py": {
+    "executable": true,
+    "sha256": "0469ebacfb403ff75b36152ecef74c43c583075af509ae3493522895f8438430"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/night_watch_config.py": {
+    "executable": true,
+    "sha256": "1d4970a6538a70f0fb923f59ea85a7b81623c699ba6906207919ec9e6d8cf6cf"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/opal_check.sh": {
+    "executable": true,
+    "sha256": "637b83b497667eb90e128dc844af67c089998086e8d204ba90c12a3c2585cf26"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/protocol_diff.py": {
+    "executable": true,
+    "sha256": "fa33b2ac4836589505510c53c3f36a620cbdc8f33eb98dddf73be5a0534891f0"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/protocol_manifest.py": {
+    "executable": true,
+    "sha256": "214ae246351394690b2027ca590b12cc02d383d763941d546c78f2da0e10f7ef"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/retain_footage.sh": {
+    "executable": true,
+    "sha256": "c5af4767299faf1837500eedf26e766cef3645efc3ce28c07b32a0b4863b0089"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/sale_mode.py": {
+    "executable": false,
+    "sha256": "d8f60c7eaeaa6d88f42fd547375bfc99f301d482e4f8cf449be12e0cccde680e"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/snap.sh": {
+    "executable": true,
+    "sha256": "24b67d20ea10355652a8d8aef39a7e416abb9c3b98ddf2fdcaf6d6a3df99b4e3"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/snap_once.sh": {
+    "executable": true,
+    "sha256": "d91062c8341bc3fcfef4c112860db366567b973ed5ab6c833ea134fcbe2c7e78"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_keyword_detect.py": {
+    "executable": true,
+    "sha256": "92f489bb2bb7a78476f8467a088fdac8c137ab01fc75e1ad8ea08fbe3ca7151f"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_mode.sh": {
+    "executable": true,
+    "sha256": "975f4c59211cc9277e0eae0dee8daa4f1f9cdb5bfc8f8ed4b8da1e40a6d1d0a4"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_mode_cam_lines.py": {
+    "executable": true,
+    "sha256": "2251b376926fe66e166294616abd878bd0eded1f24f613d0eba0b1b67a569be7"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_mode_json_get.py": {
+    "executable": true,
+    "sha256": "1cb181d967da76945fc313bff176452f1bf07993dbee7e7c18f9a60f543d38b1"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_mode_proof.py": {
+    "executable": true,
+    "sha256": "8b2614100847fdab4b55c2035fd59cdba829b7f8a85f889e33ac63e358dffd58"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_mode_stop_recording.py": {
+    "executable": true,
+    "sha256": "6fa1d3281b6d4c2baf1c9248d5ec7d83cb45d37adc219da56f667f3a2286465f"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/staff_mode_write_state.py": {
+    "executable": true,
+    "sha256": "53fc76595709d72f8a482b32fb3b232e38827ea58d317fd0fd22659052244503"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/start_sale.sh": {
+    "executable": true,
+    "sha256": "a219195c3b47df54415abad6ff81a3ec74bb6086140151d8ba3b319a5a5c3da1"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/stop_sale.sh": {
+    "executable": true,
+    "sha256": "38483997c894240ce875433968996f3dc2714c1e60122d8e2f584b1842fd9e53"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/tamper_alert.py": {
+    "executable": false,
+    "sha256": "076ea7c8b977988770310efd9efd39c05c4dfe6b647816883b13dcfef13de2c8"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/temp_watch.sh": {
+    "executable": true,
+    "sha256": "35a6dfed0fe0cbd84bb74f5de53f54dd24e27be385fba8571df6c8e874973ecd"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/track_data.sh": {
+    "executable": true,
+    "sha256": "176af02193d82435683cd168cbf2c9f309bf9ee312c20200bb89cb5fce2e7eb7"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/verify_alert_dispute.py": {
+    "executable": true,
+    "sha256": "0bdd03f00880e10c8b76794076d308d51b85e664fa26f983a39a2f739bab32c1"
+  },
+  "home/bmesecurity/.openclaw/workspace/scripts/watchdog_ack.py": {
+    "executable": true,
+    "sha256": "709b633515cfaa5fa51123ddc76630a1972c183bfe2bf25d3dd0952f551669d4"
+  },
+  "schedule/user.crontab": {
+    "executable": false,
+    "sha256": "0e13e8333e824408851d79d367c352f75653bf2222fd705b8699e9bbcade0d45"
+  },
+  "usr/local/bin/disk-alert.sh": {
+    "executable": true,
+    "sha256": "da67196d5d6e11931651e5a2322ef8a408ec668e8bc9ad80ad47aecb16650cec"
+  }
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Camera Snapshot Proxy
+After=network.target
+
+[Service]
+Type=simple
+User=bmesecurity
+WorkingDirectory=/home/bmesecurity/.openclaw/workspace
+ExecStart=/usr/bin/python3 /home/bmesecurity/.openclaw/workspace/cam-proxy.py
+Restart=always
+RestartSec=5
+Environment=CAM_PROXY_PORT=8788
+Environment=USER=bmesecurity

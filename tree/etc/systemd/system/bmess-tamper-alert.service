@@ -1,0 +1,13 @@
+[Unit]
+Description=BMESS Tamper Alert Listener
+After=network.target
+
+[Service]
+Type=simple
+User=bmesecurity
+ExecStart=/usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/tamper_alert.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

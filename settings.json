@@ -1,0 +1,116 @@
+{
+  "REBUILD_ADDRESS_10_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_11_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_12_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_13_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_15_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:303"
+  ],
+  "REBUILD_ADDRESS_16_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:309"
+  ],
+  "REBUILD_ADDRESS_17_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:315"
+  ],
+  "REBUILD_ADDRESS_18_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:321"
+  ],
+  "REBUILD_ADDRESS_8_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/hc_health.sh:31",
+    "home/bmesecurity/.openclaw/workspace/scripts/hc_health.sh:36",
+    "home/bmesecurity/.openclaw/workspace/scripts/link_quality_watch.sh:12",
+    "home/bmesecurity/.openclaw/workspace/scripts/boot_notify.sh:35",
+    "home/bmesecurity/.openclaw/workspace/scripts/track_data.sh:14",
+    "home/bmesecurity/.openclaw/workspace/scripts/check_camera_block.sh:4",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_start.sh:11"
+  ],
+  "REBUILD_DM_CHAT_2_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/motion_sequence.py:34",
+    "home/bmesecurity/.openclaw/workspace/scripts/browser_stale_watch.sh:131",
+    "home/bmesecurity/.openclaw/workspace/scripts/temp_watch.sh:8",
+    "home/bmesecurity/.openclaw/workspace/scripts/retain_footage.sh:31",
+    "home/bmesecurity/.openclaw/workspace/scripts/dup_recording_watch.py:21",
+    "home/bmesecurity/.openclaw/workspace/scripts/night_selfcheck.py:18",
+    "home/bmesecurity/.openclaw/workspace/scripts/keepalive.sh:7",
+    "home/bmesecurity/.openclaw/workspace/scripts/link_quality_watch.sh:17",
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:1154",
+    "home/bmesecurity/.openclaw/workspace/scripts/boot_notify.sh:7",
+    "home/bmesecurity/.openclaw/workspace/scripts/tamper_alert.py:10",
+    "home/bmesecurity/.openclaw/workspace/scripts/network_watch.sh:18",
+    "home/bmesecurity/.openclaw/workspace/scripts/camera_watchdog.py:24",
+    "home/bmesecurity/.openclaw/workspace/scripts/track_data.sh:88",
+    "home/bmesecurity/.openclaw/workspace/scripts/agentdvr_watchdog.sh:6",
+    "home/bmesecurity/.openclaw/workspace/scripts/net_heal.sh:14",
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_spool.py:11",
+    "usr/local/bin/disk-alert.sh:18",
+    "schedule/user.crontab:2"
+  ],
+  "REBUILD_GROUP_CHAT_1_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/motion_sequence.py:33",
+    "home/bmesecurity/.openclaw/workspace/scripts/temp_watch.sh:9",
+    "home/bmesecurity/.openclaw/workspace/scripts/snap_once.sh:5",
+    "home/bmesecurity/.openclaw/workspace/scripts/dup_recording_watch.py:22",
+    "home/bmesecurity/.openclaw/workspace/scripts/night_selfcheck.py:17",
+    "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh:6",
+    "home/bmesecurity/.openclaw/workspace/scripts/hourly_cam_watch.py:15",
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:65",
+    "home/bmesecurity/.openclaw/workspace/scripts/disk_check.sh:11",
+    "home/bmesecurity/.openclaw/workspace/scripts/camera_watchdog.py:25",
+    "home/bmesecurity/.openclaw/workspace/scripts/staff_mode.sh:18",
+    "home/bmesecurity/.openclaw/workspace/scripts/flag_clip.sh:5",
+    "home/bmesecurity/.openclaw/workspace/scripts/location_reminder.sh:4",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_start.sh:7",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_stop.sh:7"
+  ],
+  "REBUILD_HC_URL_6_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/hc_health.sh:6"
+  ],
+  "REBUILD_OPENCLAW_TOKEN_14_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:69"
+  ],
+  "REBUILD_OPERATOR_DM_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/staff_mode.sh:19"
+  ],
+  "REBUILD_SITE_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/staff_mode.sh:7",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_start.sh:5",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_stop.sh:5"
+  ],
+  "REBUILD_TELEGRAM_3_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/browser_stale_watch.sh:130",
+    "home/bmesecurity/.openclaw/workspace/scripts/temp_watch.sh:7",
+    "home/bmesecurity/.openclaw/workspace/scripts/retain_footage.sh:30",
+    "home/bmesecurity/.openclaw/workspace/scripts/keepalive.sh:6",
+    "home/bmesecurity/.openclaw/workspace/scripts/morning_check.sh:5",
+    "home/bmesecurity/.openclaw/workspace/scripts/alert_listener.py:64",
+    "home/bmesecurity/.openclaw/workspace/scripts/boot_notify.sh:6",
+    "home/bmesecurity/.openclaw/workspace/scripts/disk_check.sh:10",
+    "home/bmesecurity/.openclaw/workspace/scripts/tamper_alert.py:9",
+    "home/bmesecurity/.openclaw/workspace/scripts/network_watch.sh:17",
+    "home/bmesecurity/.openclaw/workspace/scripts/camera_watchdog.py:23",
+    "home/bmesecurity/.openclaw/workspace/scripts/track_data.sh:86",
+    "home/bmesecurity/.openclaw/workspace/scripts/staff_mode.sh:17",
+    "home/bmesecurity/.openclaw/workspace/scripts/flag_clip.sh:4",
+    "home/bmesecurity/.openclaw/workspace/scripts/agentdvr_watchdog.sh:5",
+    "home/bmesecurity/.openclaw/workspace/scripts/location_reminder.sh:3",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_start.sh:6",
+    "home/bmesecurity/.openclaw/workspace/scripts/net_heal.sh:13",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_stop.sh:6",
+    "usr/local/bin/disk-alert.sh:17",
+    "schedule/user.crontab:2"
+  ],
+  "REBUILD_X750V_PW_7_END": [
+    "home/bmesecurity/.openclaw/workspace/scripts/hc_health.sh:26",
+    "home/bmesecurity/.openclaw/workspace/scripts/track_data.sh:9",
+    "home/bmesecurity/.openclaw/workspace/scripts/check_camera_block.sh:4",
+    "home/bmesecurity/.openclaw/workspace/scripts/after_hours_start.sh:12"
+  ]
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Argus Boot Notification
+After=network-online.target openclaw-gateway.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=bmesecurity
+ExecStart=/home/bmesecurity/.openclaw/workspace/scripts/boot_notify.sh
+RemainAfterExit=no
+
+[Install]
+WantedBy=multi-user.target

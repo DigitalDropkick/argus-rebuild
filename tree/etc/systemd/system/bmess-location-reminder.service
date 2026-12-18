@@ -1,0 +1,14 @@
+[Unit]
+Description=BMESS Location Reminder — prompt operator to confirm camera zones at boot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStartPre=/bin/sleep 20
+ExecStart=/home/bmesecurity/.openclaw/workspace/scripts/location_reminder.sh
+User=bmesecurity
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

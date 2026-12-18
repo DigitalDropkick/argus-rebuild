@@ -1,0 +1,13 @@
+[Unit]
+Description=BMESS Hotspot Keepalive
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /home/bmesecurity/.openclaw/workspace/scripts/keepalive.sh
+Restart=always
+RestartSec=5
+User=bmesecurity
+
+[Install]
+WantedBy=multi-user.target

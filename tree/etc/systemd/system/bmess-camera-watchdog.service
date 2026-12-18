@@ -1,0 +1,13 @@
+[Unit]
+Description=Site - Camera Watchdog
+After=network.target AgentDVR.service bmess-alert-listener.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/bmesecurity/.openclaw/workspace/scripts/camera_watchdog.py
+Restart=always
+RestartSec=10
+User=bmesecurity
+
+[Install]
+WantedBy=multi-user.target
